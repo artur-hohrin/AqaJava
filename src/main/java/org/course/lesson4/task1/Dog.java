@@ -1,6 +1,6 @@
-package org.course.lesson4;
+package org.course.lesson4.task1;
 
-public class Dog extends Animal{
+public class Dog extends Animal {
     private String name;
     private static int dogCount = 0;
     private final int RUN_LIMIT = 500;

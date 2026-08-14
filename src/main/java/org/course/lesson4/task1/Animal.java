@@ -1,4 +1,4 @@
-package org.course.lesson4;
+package org.course.lesson4.task1;
 
 public class Animal {
     private int animalCount = 0;
