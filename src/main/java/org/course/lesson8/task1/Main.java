@@ -1,4 +1,4 @@
-package org.course.lesson7.task1;
+package org.course.lesson8.task1;
 
 import java.util.ArrayList;
 import java.util.HashMap;
