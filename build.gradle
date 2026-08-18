@@ -1,0 +1,28 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.gradle'
+version = '1.0-SNAPSHOT'
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Платформа JUnit 5 и сам движок тестов (уже были у вас)
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    // Зависимость для Selenium (Java-клиент)
+    implementation 'org.seleniumhq.selenium:selenium-java:4.23.1'
+}
+
+test {
+    useJUnitPlatform()
+}
