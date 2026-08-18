@@ -1,16 +1,18 @@
-package org.course.lesson4.task2;
+package org.course.lesson5.task2;
 
-public class Rectangle implements Figure{
+public class Triangle implements Figure{
     private String name;
     private int a;
     private int b;
+    private int c;
     private String fillColor;
     private String borderColor;
 
-    public Rectangle(String name, int a, int b, String fillColor, String borderColor){
+    public Triangle(String name, int a, int b, int c, String fillColor, String borderColor){
         this.name=name;
         this.a=a;
         this.b=b;
+        this.c=c;
         this.fillColor=fillColor;
         this.borderColor=borderColor;
     }
@@ -22,12 +24,13 @@ public class Rectangle implements Figure{
 
     @Override
     public double getP() {
-        return (a+b)*2;
+        return a+b+c;
     }
 
     @Override
     public double getS() {
-        return a*b;
+        double p = (a + b + c) / 2.0;
+        return Math.sqrt(p * (p - a) * (p - b) * (p - c));
     }
 
     @Override
