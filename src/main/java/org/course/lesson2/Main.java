@@ -1,4 +1,4 @@
-package org.course.lesson1;
+package org.course.lesson2;
 
     public class Main {
         public static void main(String[] args) {
