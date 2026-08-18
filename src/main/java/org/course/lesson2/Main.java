@@ -9,7 +9,6 @@ package org.course.lesson2;
             main.printColor();
             main.compareNumbers();
 
-
         }
 
         public void printThreeWords(){
