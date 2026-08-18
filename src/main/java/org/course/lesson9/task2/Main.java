@@ -1,4 +1,4 @@
-package org.course.lesson8.task2;
+package org.course.lesson9.task2;
 
 import java.util.ArrayList;
 import java.util.Arrays;

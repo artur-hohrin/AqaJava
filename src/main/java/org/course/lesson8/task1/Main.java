@@ -1,12 +1,39 @@
 package org.course.lesson8.task1;
 
-import java.util.Arrays;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Map;
 
 public class Main {
-    static int num[] = {1,2,34,54,1,24,34,23};
-    static long even = Arrays.stream(num).filter(n ->n%2==0).count();
-
     public static void main(String[] args) {
-        System.out.println(even);
+
+        ArrayList <String> arrayList = new ArrayList<>();
+        arrayList.add("яблоко");
+        arrayList.add("банан");
+        arrayList.add("яблоко");
+        arrayList.add("груша");
+        arrayList.add("банан");
+        arrayList.add("яблоко");
+        arrayList.add("арбуз");
+        arrayList.add("арбуз");
+        arrayList.add("апельсин");
+        arrayList.add("груша");
+        arrayList.add("банан");
+        arrayList.add("дыня");
+
+        Map<String, Integer> map = new HashMap<>();
+        for(String fruits : arrayList){
+            if(map.containsKey(fruits)){
+                int count = map.get(fruits);
+                map.put(fruits, count + 1);
+            }else {
+                map.put(fruits, 1);
+            }
+        }
+
+        for(Map.Entry<String, Integer> result : map.entrySet()){
+            System.out.println(result.getKey() + " " + result.getValue());
+        }
+
     }
 }

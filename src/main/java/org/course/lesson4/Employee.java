@@ -1,4 +1,4 @@
-package org.course.lesson3;
+package org.course.lesson4;
 
 public class Employee {
     private String fio;

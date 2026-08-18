@@ -1,4 +1,4 @@
-package org.course.lesson4.task1;
+package org.course.lesson5.task1;
 
 public class Cat extends Animal {
     private String name;
