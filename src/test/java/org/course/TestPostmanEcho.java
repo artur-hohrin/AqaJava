@@ -1,5 +1,6 @@
 package org.course;
 
+import io.qameta.allure.Description;
 import io.restassured.RestAssured;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
@@ -15,6 +16,7 @@ public class TestPostmanEcho {
     }
 
     @Test
+    @Description("Проверка метода GET")
     public void testGet(){
         given()
                 .queryParam("foo1", "bar1")
@@ -34,6 +36,7 @@ public class TestPostmanEcho {
     }
 
     @Test
+    @Description("Проверка метода POST с обычным текстом")
     public void testPostRawText(){
         String requestBody = "\"test\": \"value\"";
 
@@ -53,6 +56,7 @@ public class TestPostmanEcho {
     }
 
     @Test
+    @Description("Проверка метода POST с \"таблицей\"")
     public void testPostFromData(){
         given()
                 .contentType("application/x-www-form-urlencoded; charset=UTF-8")
@@ -73,6 +77,7 @@ public class TestPostmanEcho {
     }
 
     @Test
+    @Description("Проверка метода PUT")
     public void testPut(){
         String requestBody = "This is expected to be sent back as part of response body.";
 
@@ -93,6 +98,7 @@ public class TestPostmanEcho {
     }
 
     @Test
+    @Description("Проверка метода PATCH")
     public void testPatch(){
         String requestBody = "This is expected to be sent back as part of response body.";
 
@@ -113,6 +119,7 @@ public class TestPostmanEcho {
     }
 
     @Test
+    @Description("Проверка метода DELETE")
     public void testDelete(){
         String requestBody = "This is expected to be sent back as part of response body.";
 
